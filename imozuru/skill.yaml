@@ -1,0 +1,5 @@
+name: "imozuru"
+title: "imozuru（芋づる式の原文調査）"
+description: "知らない分野を、用語・中心人物・媒体の地図から引用とリンクを芋づる式にたどり、要約ではなく原文そのものを集めて論点ごとに示す深掘り調査。深く掘る調査を頼まれたときに使う。"
+category: "Work and knowledge"
+include_in_prompt: true
